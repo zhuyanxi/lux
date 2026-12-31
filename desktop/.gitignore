@@ -1,0 +1,5 @@
+/build/
+# The root .gitignore ignores every path named lux.
+!/internal/lux/
+/.mygo/
+mygo_windows_*.syso

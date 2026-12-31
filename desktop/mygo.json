@@ -1,0 +1,9 @@
+{
+  "name": "Lux",
+  "slug": "lux-desktop",
+  "identifier": "com.github.iawia002.lux",
+  "version": "0.1.0",
+  "license": "MIT",
+  "out": "build",
+  "linux": { "webview": false, "categories": ["AudioVideo", "Network"] }
+}
